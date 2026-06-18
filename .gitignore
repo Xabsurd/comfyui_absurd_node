@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ComfyUI / local
+*.log
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
